@@ -216,7 +216,7 @@ icon('chevron-down', { size: 'md' }); // <svg class="gos-icon gos-icon--md" …>
 Install it from GitHub:
 
 ```bash
-npm install github:ellroberts/glazeos-design-system
+npm install github:reece-dotcom/glazeos-design-system
 ```
 
 Then load the CSS once, after the client theme variables are set:
